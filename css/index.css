@@ -1,0 +1,280 @@
+.navbar {
+    display: flex;
+    background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 25px;
+    padding: 2px 25px;
+    border: 3px solid black;
+    position: sticky;
+}
+
+#navbar_logo {
+    width: 48px;
+    height: 48px;
+}
+
+#navbar_logo img {
+    width: 48px;
+    height: 48px;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.links a {
+    margin: 15px;
+    padding: 6px;
+    font-size: larger;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.links a:hover {
+    border: 2px solid grey;
+    border-radius: 25px;
+    padding: 4px;
+    color: grey;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(48, 48, 48);
+    color: white;
+    border-radius: 10px;
+    position: relative;
+    bottom: 2%;
+    border: 1px solid black;
+}
+
+footer div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: 1em;
+    line-height: 150%;
+}
+
+footer ul {
+    text-decoration: none;
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+}
+
+.social_link>* {
+    text-decoration: none;
+    color: white;
+}
+
+.social_link>*:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    text-align: center;
+    color: lightgrey;
+<<<<<<< HEAD
+}
+
+
+header h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: oblique;
+    padding: 16px 24px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #dddd;
+}
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* 🔥 THIS moves text up */
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-text h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-style: oblique;
+}
+
+.intro-text p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+
+.intro-text {
+    flex: 1;
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+    animation-delay: 0.2s;
+}
+
+
+
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+.main-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+
+.intro-content {
+    display: flex;
+    justify-content: center;
+    opacity: 0;
+    transform: scale(0.8) translateY(40px);
+    animation: popIn 1s ease forwards;
+}
+
+
+
+.main-image img {
+    width: 60%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-image img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(red, green, blue, alpha);
+}
+
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.8) translateY(40px);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.03) translateY(0);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+
+
+
+
+
+
+
+.highlights {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.info-card {
+    flex: 1;
+    background-color: #f8f9fa;
+    border: 1px solid #dddd;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.info-card h2 {
+    margin-bottom: 15px;
+    font-style: oblique;
+}
+
+.info-card p {
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .intro {
+        flex-direction: column;
+    }
+
+    .highlights {
+        flex-direction: column;
+    }
+
+    footer div {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+=======
+>>>>>>> edf89a26b5516ecc4810557e6d116368ab4fbb9a
+}

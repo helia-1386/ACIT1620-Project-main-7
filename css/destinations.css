@@ -1,0 +1,169 @@
+.navbar {
+    display: flex;
+    background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 25px;
+    padding: 2px 25px;
+    border: 3px solid black;
+}
+
+#navbar_logo {
+    width: 48px;
+    height: 48px;
+}
+
+#navbar_logo img {
+    width: 48px;
+    height: 48px;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.links a {
+    margin: 15px;
+    padding: 6px;
+    font-size: larger;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.links a:hover {
+    border: 2px solid grey;
+    border-radius: 25px;
+    padding: 4px;
+    color: grey;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(48, 48, 48);
+    color: white;
+    border-radius: 10px;
+    position: relative;
+    bottom: 2%;
+    border: 1px solid black;
+}
+
+footer div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: 1em;
+    line-height: 150%;
+}
+
+footer ul {
+    text-decoration: none;
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+}
+
+.social_link>* {
+    text-decoration: none;
+    color: white;
+}
+
+.social_link>*:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    text-align: center;
+    color: lightgrey;
+}
+
+
+header h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: oblique;
+    padding: 16px 24px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #dddd;
+}
+
+
+.cities {
+    display: flex;
+    font-style: oblique;
+    gap: 16px;
+    padding: 40px 5px;
+    height: 420px;
+}
+
+.card {
+    flex: 1;
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    transition: flex 0.5s ease;
+    display: flex;
+    align-items: flex-end;
+    min-width: 0;
+}
+
+.card:hover {
+    flex: 3;
+}
+
+.card-content {
+    width: 100%;
+    padding: 20px;
+    color: white;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.15));
+}
+
+.card-content h2 {
+    margin: 0 0 10px 0;
+    font-size: 25px;
+}
+
+.card-content p {
+    margin: 0;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+}
+
+.card:hover .card-content p {
+    opacity: 1;
+    max-height: 120px;
+}
+
+.vancouver {
+    background-image: url("../images/vancouver.jpg");
+}
+
+.victoria {
+    background-image: url("../images/victoria.jpg");
+}
+
+.kelowna {
+    background-image: url("../images/kelowna.jpg");
+}
+
+.whistler {
+    background-image: url("../images/whistler.jpg");
+}
+
+.kamloops {
+    background-image: url("../images/kamloops.jpg");
+}
+
+.princegeorge {
+    background-image: url("../images/princegeorge.jpg");
+}
